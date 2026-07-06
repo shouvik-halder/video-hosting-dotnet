@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Project.Host/Project.Host.csproj" DefaultStartup="true"/>
+    <Project Path="src/Project.Application/Project.Application.csproj"/>
+    <Project Path="src/Project.Infrastructure/Project.Infrastructure.csproj"/>
+    <Project Path="src/Project.Domain/Project.Domain.csproj"/>
+  </Folder>
+</Solution>

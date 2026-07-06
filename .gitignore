@@ -1,0 +1,23 @@
+bin/
+obj/
+
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+.vs/
+.vscode/*
+!.vscode/settings.json
+
+appsettings.Local.json
+appsettings.Development.json
+*.Development.json
+
+# Local infrastructure/secrets
+docker-compose.override.yml
+docker-compose.override.yaml
+Identity/docker-compose.yaml
+
+# OS/editor noise
+.DS_Store
