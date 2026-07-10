@@ -1,0 +1,16 @@
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2025-latest
+    container_name: projectdb
+    restart: unless-stopped
+    environment:
+      - ACCEPT_EULA=Y
+      - MSSQL_SA_PASSWORD=P@ssw0rd2026!
+      - MSSQL_PID=EnterpriseDeveloper
+    ports:
+      - "1434:1433"
+    volumes:
+      - project_sqlserver_data:/var/opt/mssql
+
+volumes:
+  project_sqlserver_data:

@@ -1,7 +1,3 @@
-using Identity.Application.Abstraction.Persistence;
-using Identity.Application.Abstraction.Security;
-using Identity.Domain.Aggregates.User;
-using Identity.Domain.ValueObjects;
 
 namespace Identity.Application.Features.Authentication.Register;
 
